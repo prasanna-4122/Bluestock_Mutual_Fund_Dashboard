@@ -1,0 +1,21 @@
+BLUESTOCK MUTUAL FUND DASHBOARD
+SELF-REVIEW CHECKLIST
+
+[✓] Industry Overview page completed.
+[✓] Fund Performance page completed.
+[✓] Investor Analytics page completed.
+[✓] SIP & Market Trends page completed.
+[✓] Monthly SIP Trend chart created.
+[✓] Total SIP Amount card created.
+[✓] Final_Report.pdf prepared.
+[✓] PowerPoint presentation prepared.
+[✓] README.md created.
+[ ] Power BI file saved in project folder.
+[ ] GitHub repository created.
+[ ] Project files uploaded to GitHub.
+[ ] GitHub v1.0 tag created.
+
+Project Status: Dashboard and documentation prepared.
+
+Author: Prasanna
+Department: CSE
